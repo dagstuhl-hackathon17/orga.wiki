@@ -1,1 +1,54 @@
-* ...
+* C++14 / 17 header support in RIOT
+
+* IDE extensions (e.g. Atom, VIM)
+    - scaffolding for creating new RIOT projects
+    - auto completion
+    - easy way to access documentation
+
+* Security related topics
+    - HowTos on how to use security related modules in RIOT (DTLS, TweetNaCl, ...)
+        + more documentation
+        + create tutorials
+        + provide example code
+
+* Bootloader and OTA updates
+
+* BLE
+    - port MyNewt's BLE stack to RIOT
+    - interop testing with different BLE stacks
+    - IPv6 over BLE https://tools.ietf.org/html/rfc7668
+
+* CoAP: implement more features in RIOT
+    - resource directory
+    - observable
+    - HTTP <-> CoAP proxy
+    - more content formats (xml,...)
+    - fragmentation (blockwise transfers in CoAP)
+
+* 6TSCH (and ICNTSCH)
+    - native TSCH implementation in RIOT OR provide a port of OpenWSN to RIOT
+
+* Energy measurements
+    - beforehand:
+        + find a default measurement tool
+    - hackathon:
+        + implement low power modes for different MCUs
+        + identify problems with developement hardware (e.g., current leaks)
+        + identify problems with current peripheral driver implementations (e.g., initialized but unused peripherals)
+        + identify conceptual challenges with the energy management system (e.g., timer concept)
+        + optimize power consumption
+
+* RPL improvements in RIOT
+    - implement RPL option header handling https://tools.ietf.org/html/rfc6553
+    - implement non-storing mode                                              
+    - implement 6LoRH to compress IP-in-IP encapsulation for the data plane https://tools.ietf.org/html/rfc8138
+
+* CCN / NDN
+    - header compression (incl. name compression) (stateful / stateless)
+    - fragmention (evaluate https://datatracker.ietf.org/doc/draft-mosko-icnrg-beginendfragment/)
+    - bootstrapping of CCN / NDN IoT deployments
+    - evaluate large-scale IoT deployments (IoTLab) with ccn-lite and ndn-riot
+
+* RIOT misc
+    - unique ID generation for each program (during the flash process?)
+    - improve documentation and tutorials for users
