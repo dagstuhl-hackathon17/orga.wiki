@@ -59,6 +59,9 @@
     - edge computing / unikernel approach (based on CCN-lite)
     - [mgmt, security]
 
+* Cloud
+    - mapping ICN to cloud
+
 * RIOT misc
     - unique ID generation for each program (during the flash process?)
     - improve documentation and tutorials for users
