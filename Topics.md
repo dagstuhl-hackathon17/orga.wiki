@@ -20,8 +20,8 @@
     - IPv6 over BLE https://tools.ietf.org/html/rfc7668
 
 * CoAP: implement more features in RIOT
-    - resource directory
-    - observable
+    - resource directory (RD)
+    - RD discovery
     - HTTP <-> CoAP proxy
     - more content formats (xml,...)
     - fragmentation (blockwise transfers in CoAP)
