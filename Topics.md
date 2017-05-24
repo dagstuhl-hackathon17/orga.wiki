@@ -1,4 +1,5 @@
 * C++14 / 17 header support in RIOT
+    - support of C++ Timer API
 
 * IDE extensions (e.g. Atom, VIM)
     - scaffolding for creating new RIOT projects
