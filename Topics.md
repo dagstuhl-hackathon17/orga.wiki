@@ -1,16 +1,19 @@
 * C++14 / 17 header support in RIOT
     - support of C++ Timer API
+    - [energy]
 
 * IDE extensions (e.g. Atom, VIM)
     - scaffolding for creating new RIOT projects
     - auto completion
     - easy way to access documentation
+    - [n/a]
 
 * Security related topics
     - HowTos on how to use security related modules in RIOT (DTLS, TweetNaCl, ...)
         + more documentation
         + create tutorials
         + provide example code
+     - Testing of vulnerabilities?
 
 * Bootloader and OTA updates
 
@@ -25,9 +28,11 @@
     - HTTP <-> CoAP proxy
     - more content formats (xml,...)
     - fragmentation (blockwise transfers in CoAP)
+    - [performance comparison ICN]
 
 * 6TSCH (and ICNTSCH)
     - native TSCH implementation in RIOT OR provide a port of OpenWSN to RIOT
+    - [link layer optimization]
 
 * Energy measurements
     - beforehand:
@@ -48,7 +53,11 @@
     - header compression (incl. name compression) (stateful / stateless)
     - fragmention (evaluate https://datatracker.ietf.org/doc/draft-mosko-icnrg-beginendfragment/)
     - bootstrapping of CCN / NDN IoT deployments
-    - evaluate large-scale IoT deployments (IoTLab) with ccn-lite and ndn-riot
+    - evaluate large-scale IoT deployments (IoTLab) with ccn-lite and ndn-riot, testbed characteristic
+    - prototype to manage ICN nodes
+    - ICN firewall
+    - edge computing / unikernel approach (based on CCN-lite)
+    - [mgmt, security]
 
 * RIOT misc
     - unique ID generation for each program (during the flash process?)
