@@ -65,3 +65,10 @@
 * RIOT misc
     - unique ID generation for each program (during the flash process?)
     - improve documentation and tutorials for users
+
+Pekka
+
+* interested in the IoT infrastructure, i.e. things like WoT and microservices including unikernels
+* automatic mapping of BLE attributes to CoAP/HTTP JSON and vice versa, i.e. not IPv6 over BLE but protocol
+translation.
+* interested in security of _open_ infrastructures, i.e. applying lessons learned from blockchains and DoS countermeasures to IoT infrastructure, and especially WoT.
