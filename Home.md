@@ -3,4 +3,4 @@ Welcome to the Orga wiki!
 * [[Topics]]
 
 ## Logistics
-* [[Cab Sharing]]
+* Arrival and departure time ([[Cab Sharing]])
