@@ -7,6 +7,7 @@
 | Martine Lenders      | Sun 15:26| Türkismühle | Y |
 | Pekka Nikander | Sun 18:35 | FRA | TBA|
 | Robert Hartung | Sun 14:26 | Türkismühle | Y | 
+| Michał Król | Sun 09:55 / 17:05 or 21:25  | Hahn / Luxemburg | Y |
 
 
 # Departure
