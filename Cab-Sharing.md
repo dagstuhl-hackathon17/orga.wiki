@@ -6,6 +6,7 @@
 | Thomas Schmidt      | Sun 15:26| Türkismühle | Y |
 | Martine Lenders      | Sun 15:26| Türkismühle | Y |
 | Pekka Nikander | Sun 18:35 | FRA | TBA|
+| Robert Hartung | Sun 14:26 | Türkismühle | Y | 
 
 
 # Departure
