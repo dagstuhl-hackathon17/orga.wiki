@@ -17,3 +17,4 @@
 | Thomas Schmidt      | Fr 15:32 | Türkismühle | Y |
 | Martine Lenders      | Fr 15:32 | Türkismühle | Y |
 | Pekka Nikander | Fri 19:30 | FRA | TBA|
+| Robert Hartung | Fr 15:32 | Türkismühle | Y |
