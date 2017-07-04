@@ -16,6 +16,8 @@
 
 | Name          | Time          | Departure Station  | Cab sharing |
 | ------------- |-------------:|----------------:|:------------:|
+| Michael Frey      | Fr 08:32 | Türkismühle | Y |
+| Felix Shzu-Juraschek      | Fr 08:32 | Türkismühle | Y |
 | Matthias Wählisch      | Fr 15:32 | Türkismühle | Y |
 | Thomas Schmidt      | Fr 15:32 | Türkismühle | Y |
 | Martine Lenders      | Fr 15:32 | Türkismühle | Y |
