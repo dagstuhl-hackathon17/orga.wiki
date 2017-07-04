@@ -6,8 +6,7 @@
 | Matthias Wählisch      | Sun 15:26| Türkismühle | Y |
 | Thomas Schmidt      | Sun 15:26| Türkismühle | Y |
 | Martine Lenders      | Sun 15:26| Türkismühle | Y |
-| Pekka Nikander | Sun 18:35 | FRA | Maybe? |
-| - alternatively | Sun 21:26 | Türkismühle | Y |
+| Pekka Nikander | Sun 18:35 / 21:26 | FRA / Türkismühle | Y |
 | Michał Król | Sun 09:55 / 17:05 or 21:25  | Hahn / Luxemburg | Y |
 | Michael Frey | Sun 17:26 | Türkismühle | Y | 
 | Felix Shzu-Juraschek | Sun 17:26 | Türkismühle | Y | 
@@ -23,4 +22,4 @@
 | Thomas Schmidt      | Fr 15:32 | Türkismühle | Y |
 | Martine Lenders      | Fr 15:32 | Türkismühle | Y |
 | Robert Hartung | Fr 15:32 | Türkismühle | Y |
-| Pekka Nikander | Fr 19:30 | FRA | TBA|
+| Pekka Nikander | Fr 15:32 / 19:30 | Türkismühle / FRA | TBA|
