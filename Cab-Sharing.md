@@ -24,3 +24,4 @@
 | Martine Lenders      | Fr 15:32 | Türkismühle | Y |
 | Robert Hartung | Fr 15:32 | Türkismühle | Y |
 | Pekka Nikander | Fr 15:32 / 19:30 | Türkismühle / FRA | Y |
+| Hauke Petersen | Fr 15:32 | Türkismühle | Y |
