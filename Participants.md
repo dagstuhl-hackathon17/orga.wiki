@@ -1,7 +1,7 @@
 # List of Participants
 (preliminary)
 
-|   |   |   |
+| Name|Affiliation| E-Mail|
 |---|---|---|
 Kai Beckmann | Hochschule RheinMain | kai.beckmann(AT)hs-rm.de
 Balazs Faludi | Universität Basel | balazs.faludi(AT)unibas.ch
