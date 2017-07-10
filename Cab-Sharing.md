@@ -10,6 +10,7 @@
 | Michał Król | Sun 09:55  | Frankfurt Hahn  | Y |
 | Michael Frey | Sun 17:26 | Türkismühle | Y | 
 | Felix Shzu-Juraschek | Sun 17:26 | Türkismühle | Y | 
+| Hauke Petersen | Sun 20:26 | Türkismühle | Y | 
 
 
 # Departure
