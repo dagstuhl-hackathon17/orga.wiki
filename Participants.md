@@ -5,7 +5,7 @@
 |---|---|---|
 Kai Beckmann | Hochschule RheinMain | kai.beckmann(AT)hs-rm.de
 Balazs Faludi | Universität Basel | balazs.faludi(AT)unibas.ch
-Michael Frey | MSA | Michael.Frey(AT)MSAsafety.com
+Michael Frey | MSA Safety | Michael.Frey(AT)MSAsafety.com
 Cenk Gündogan | HAW Hamburg | cenk.guendogan(AT)haw-hamburg.de
 Oliver Hahm | Zühlke | oleg(AT)riot-os.org
 Robert Hartung | TU Brauschweig | hartung(AT)ibr.cs.tu-bs.de
@@ -20,6 +20,6 @@ Pekka Nikander | Aalto University | pekka.nikander(AT)aalto.fi
 Hauke Petersen | Freie Universität Berlin | hauke.petersen(AT)fu-berlin.de
 Michel Rottleuthner | HAW Hamburg | michel.rottleuthner(AT)haw-hamburg.de
 Christopher Scherb | Universität Basel | christopher.scherb(AT)unibas.ch
-Felix Shzu-Juraschek | MSA | Felix.Shzu-Juraschek(AT)MSAsafety.com
+Felix Shzu-Juraschek | MSA Safety| Felix.Shzu-Juraschek(AT)MSAsafety.com
 Thomas Schmidt | HAW Hamburg | t.schmidt(AT)haw-hamburg.de
 Matthias Wählisch | Freie Universität Berlin | m.waehlisch(AT)fu-berlin.de
