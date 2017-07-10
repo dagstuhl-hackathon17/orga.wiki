@@ -1,3 +1,6 @@
+
+## Topics 
+
 * C++14 / 17 header support in RIOT
     - support of C++ Timer API
     - [energy]
@@ -65,6 +68,8 @@
 * RIOT misc
     - unique ID generation for each program (during the flash process?)
     - improve documentation and tutorials for users
+
+## Participants
 
 Pekka
 
