@@ -70,10 +70,12 @@
     - improve documentation and tutorials for users
 
 ## Participants
-
-Pekka
-
+### Pekka
 * interested in the IoT infrastructure, i.e. things like WoT and microservices including unikernels
 * automatic mapping of BLE attributes to CoAP/HTTP JSON and vice versa, i.e. not IPv6 over BLE but protocol
 translation.
 * interested in security of _open_ infrastructures, i.e. applying lessons learned from blockchains and DoS countermeasures to IoT infrastructure, and especially WoT.
+
+### Michael 
+* interested in ICN self-configuration/-management for an industrial IoT, particularly aspects of security and if we can self-organization
+* furthermore interested in problems and challenges in 6TiSCH and ICN for the industrial IoT
