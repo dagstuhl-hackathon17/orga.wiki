@@ -79,3 +79,9 @@ translation.
 ### Michael 
 * interested in ICN self-configuration/-management for an industrial IoT, particularly aspects of security and self-organization
 * furthermore interested in problems and challenges in 6TiSCH and ICN for the industrial IoT
+
+
+### Robert H.
+* Protocols (RPL in particular)
+* Low-level hardware stuff, especially atmega-based (e.g. low-power)
+* Test-Infrastructure and continuous integration
