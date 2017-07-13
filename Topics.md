@@ -83,5 +83,6 @@ translation.
 
 ### Robert H.
 * Protocols (RPL in particular)
-* Low-level hardware stuff, especially atmega-based (e.g. low-power)
+* Low-level hardware stuff, especially atmega-based (e.g. low-power), but also energy measurement
 * Test-Infrastructure and continuous integration
+* IDE Stuff
