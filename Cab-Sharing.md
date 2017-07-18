@@ -11,6 +11,7 @@
 | Michael Frey | Sun 17:26 | Türkismühle | Y | 
 | Felix Shzu-Juraschek | Sun 17:26 | Türkismühle | Y | 
 | Hauke Petersen | Sun 20:26 | Türkismühle | Y | 
+| Stefan Mehner | Sun 17:26 | Türkismühle | Y | 
 
 
 # Departure
@@ -25,3 +26,4 @@
 | Robert Hartung | Fr 15:32 | Türkismühle | Y |
 | Pekka Nikander | Fr 15:32 / 19:30 | Türkismühle / FRA | Y |
 | Hauke Petersen | Fr 15:32 | Türkismühle | Y |
+| Stefan Mehner | Fr 08:32 | Türkismühle | Y |
