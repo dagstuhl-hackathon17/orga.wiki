@@ -86,3 +86,8 @@ translation.
 * Low-level hardware stuff, especially atmega-based (e.g. low-power), but also [energy measurement](https://www.ibr.cs.tu-bs.de/bib/xml/Hartung:Secon:2016:Demo.html)
 * Test-Infrastructure and continuous integration
 * IDE Stuff
+
+### Stefan Mehner
+* Get familiar with RIOT
+* RIOT OS for LEGO Mindstorm NXT? (no idea how complex it is)
+* CoAP / BLE 
