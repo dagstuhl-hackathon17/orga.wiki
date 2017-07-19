@@ -1,5 +1,5 @@
 # List of Participants
-(preliminary)
+
 
 | Name|Affiliation| E-Mail|
 |---|---|---|
