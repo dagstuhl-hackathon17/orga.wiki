@@ -1,5 +1,6 @@
 Welcome to the Orga wiki!
 
+* [[Agenda]]
 * [[Topics]]
 * [[Participants]]
 
