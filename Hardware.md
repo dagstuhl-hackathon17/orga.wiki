@@ -21,4 +21,10 @@
 - 10x Netzwerkkabel in versch. Längen
 - 6x micro-USB Kabel (ZU WENIG, aber hab hier keine mehr...)
 
-## Further stuff?
+## Additional stuff?
+- 3x WiFi Access Points
+- 6x PIs + Netzadapter
+- weitere Phynodes
+- 7x USB Hubs
+- mehr micro-USB Kabel
+- 5x SD-Karten
