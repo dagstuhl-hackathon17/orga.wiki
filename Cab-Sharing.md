@@ -10,8 +10,9 @@
 | Michał Król | Sun 09:55  | Frankfurt Hahn  | Y |
 | Michael Frey | Sun 17:26 | Türkismühle | Y | 
 | Felix Shzu-Juraschek | Sun 17:26 | Türkismühle | Y | 
-| Hauke Petersen | Sun 20:26 | Türkismühle | Y | 
 | Stefan Mehner | Sun 17:26 | Türkismühle | Y | 
+| Hauke Petersen | Sun 20:26 | Türkismühle | Y | 
+
 
 
 # Departure
@@ -19,6 +20,7 @@
 | Name          | Time          | Departure Station  | Cab sharing |
 | ------------- |-------------:|----------------:|:------------:|
 | Michael Frey      | Fr 08:32 | Türkismühle | Y |
+| Stefan Mehner | Fr 08:32 | Türkismühle | Y |
 | Felix Shzu-Juraschek      | Fr 08:32 | Türkismühle | Y |
 | Matthias Wählisch      | Fr 15:32 | Türkismühle | Y |
 | Thomas Schmidt      | Fr 15:32 | Türkismühle | Y |
@@ -26,4 +28,3 @@
 | Robert Hartung | Fr 15:32 | Türkismühle | Y |
 | Pekka Nikander | Fr 15:32 / 19:30 | Türkismühle / FRA | Y |
 | Hauke Petersen | Fr 15:32 | Türkismühle | Y |
-| Stefan Mehner | Fr 08:32 | Türkismühle | Y |
