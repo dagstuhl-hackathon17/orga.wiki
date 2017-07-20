@@ -91,3 +91,8 @@ translation.
 * Get familiar with RIOT
 * RIOT OS for LEGO Mindstorm NXT? (no idea how complex it is)
 * CoAP / BLE 
+
+### Oleg
+ * interested in almost every topic ;-)
+ * IoT-NDN, particular security and compression
+ * C++ interfaces for RIOT
