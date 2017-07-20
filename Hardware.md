@@ -21,4 +21,4 @@
 - 10x Netzwerkkabel in versch. L??ngen
 - 6x micro-USB Kabel (ZU WENIG, aber hab hier keine mehr...)
 
-## Further hardware?
+## Further stuff?
