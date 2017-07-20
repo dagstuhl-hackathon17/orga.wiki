@@ -9,6 +9,8 @@
 - 1x mulle
 - 1x frdm-kw41z
 - 1x nucleo-f746 inkl. xbee
+- 2x nrf52840pdk
+- 1x nrf51dongle
 
 - 2x Linksys WiFi Router
 - 1x 8-port Ethernet Switch
@@ -21,6 +23,9 @@
 - 10x aktiver USB-Hub inkl. Netzteil
 - 20x Netzwerkkabel in versch. Längen
 - 6x micro-USB Kabel (ZU WENIG, aber hab hier keine mehr...)
+- 1x Logic-Analyzer
+- jumper cables
+- 2x serial-to-USB converters
 
 ## Additional stuff?
 - 3x WiFi Access Points [HAW]
