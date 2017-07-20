@@ -10,7 +10,7 @@
 - 1x frdm-kw41z
 - 1x nucleo-f746 inkl. xbee
 - 2x nrf52840pdk
-- 1x nrf51dongle
+- 1x nrf51dongle, 1x micro-bit, 1x calliope-mini
 
 - 2x Linksys WiFi Router
 - 1x 8-port Ethernet Switch
