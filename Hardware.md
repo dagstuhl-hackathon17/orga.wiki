@@ -15,7 +15,7 @@
 
 ### Verschiedenes
 - 5x Dreiersteckdose
-- 1x Verl??ngerungskabel (ca. 5m)
+- 1x Verlängerungskabel (ca. 5m)
 - 4x USB Akku
 - 3x aktiver USB-Hub inkl. Netzteil
 - 10x Netzwerkkabel in versch. L??ngen
