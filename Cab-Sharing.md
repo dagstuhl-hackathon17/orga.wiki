@@ -12,6 +12,7 @@
 | Felix Shzu-Juraschek | Sun 17:26 | Türkismühle | Y | 
 | Stefan Mehner | Sun 17:26 | Türkismühle | Y | 
 | Hauke Petersen | Sun 20:26 | Türkismühle | Y | 
+| Oleg Hahm | Sun 15:26 | Türksmühle | Y |
 
 
 
@@ -28,3 +29,4 @@
 | Robert Hartung | Fr 15:32 | Türkismühle | Y |
 | Pekka Nikander | Fr 15:32 / 19:30 | Türkismühle / FRA | Y |
 | Hauke Petersen | Fr 15:32 | Türkismühle | Y |
+| Oleg Hahm      | Fr 15:32 | TürkisMühle | Y |
