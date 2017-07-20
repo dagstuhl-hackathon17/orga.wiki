@@ -6,4 +6,4 @@ Welcome to the Orga wiki!
 
 ## Logistics
 * Arrival and departure time ([[Cab Sharing]])
-* [Hardware]
+* [[Hardware]]
