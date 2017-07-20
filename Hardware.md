@@ -25,7 +25,7 @@
 ## Additional stuff?
 - 3x WiFi Access Points [HAW]
 - 6x PIs + Netzadapter
-- weitere Phynodes
+- weitere Phynodes [HAW]
 - 7x USB Hubs
 - mehr micro-USB Kabel [HAW]
 - 5x SD-Karten
