@@ -19,7 +19,7 @@
 - 1x Verlängerungskabel (ca. 5m)
 - 4x USB Akku
 - 10x aktiver USB-Hub inkl. Netzteil
-- 10x Netzwerkkabel in versch. Längen
+- 20x Netzwerkkabel in versch. Längen
 - 6x micro-USB Kabel (ZU WENIG, aber hab hier keine mehr...)
 
 ## Additional stuff?
