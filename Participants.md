@@ -1,8 +1,8 @@
 # List of Participants
 
 
-| Name|Affiliation| E-Mail|
-|---|---|---|
+| Name|Affiliation| E-Mail| Github|
+|---|---|---|---|
 Kai Beckmann | Hochschule RheinMain | kai.beckmann(AT)hs-rm.de
 Balazs Faludi | Universität Basel | balazs.faludi(AT)unibas.ch
 Michael Frey | MSA Safety | Michael.Frey(AT)MSAsafety.com
@@ -23,4 +23,4 @@ Michel Rottleuthner | HAW Hamburg | michel.rottleuthner(AT)haw-hamburg.de
 Christopher Scherb | Universität Basel | christopher.scherb(AT)unibas.ch
 Felix Shzu-Juraschek | MSA Safety| Felix.Shzu-Juraschek(AT)MSAsafety.com
 Thomas Schmidt | HAW Hamburg | t.schmidt(AT)haw-hamburg.de
-Matthias Wählisch | Freie Universität Berlin | m.waehlisch(AT)fu-berlin.de
+Matthias Wählisch | Freie Universität Berlin | m.waehlisch(AT)fu-berlin.de | waehlisch
