@@ -5,7 +5,7 @@
 |---|---|---|---|
 Kai Beckmann | Hochschule RheinMain | kai.beckmann(AT)hs-rm.de
 Balazs Faludi | Universität Basel | balazs.faludi(AT)unibas.ch
-Michael Frey | MSA Safety | Michael.Frey(AT)MSAsafety.com
+Michael Frey | MSA Safety | Michael.Frey(AT)MSAsafety.com | mfrey
 Dennis Grewe | Bosch | Dennis.Grewe(AT)de.bosch.com
 Cenk Gündogan | HAW Hamburg | cenk.guendogan(AT)haw-hamburg.de
 Oliver Hahm | Zühlke | oleg(AT)riot-os.org
