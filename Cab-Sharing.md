@@ -13,7 +13,11 @@
 | Stefan Mehner | Sun 17:26 | Türkismühle | Y | 
 | Hauke Petersen | Sun 20:26 | Türkismühle | Y | 
 | Oleg Hahm | Sun 15:26 | Türksmühle | Y |
-
+| Cenk Gündogan | Sun 15:26 | Türksmühle | Y |
+| Raphael Hiesgen | Sun 15:26 | Türksmühle | Y |
+| Michel Rottleuthner | Sun 15:26 | Türksmühle | Y |
+| Dimitri Nahm | Sun 15:26 | Türksmühle | Y |
+| Peter Kietzmann | Sun 15:26 | Türksmühle | Y |
 
 
 # Departure
@@ -30,3 +34,8 @@
 | Pekka Nikander | Fr 15:32 / 19:30 | Türkismühle / FRA | Y |
 | Hauke Petersen | Fr 15:32 | Türkismühle | Y |
 | Oleg Hahm      | Fr 15:32 | TürkisMühle | Y |
+| Cenk Gündogan | Fr 15:32 | Türksmühle | Y |
+| Raphael Hiesgen | Fr 15:32 | Türksmühle | Y |
+| Michel Rottleuthner | Fr 15:32 | Türksmühle | Y |
+| Dimitri Nahm | Fr 15:32 | Türksmühle | Y |
+| Peter Kietzmann | Fr 15:32 | Türksmühle | Y |
