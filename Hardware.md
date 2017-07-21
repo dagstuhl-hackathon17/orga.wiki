@@ -34,3 +34,10 @@
 - 7x USB Hubs
 - mehr micro-USB Kabel [HAW]
 - 5x SD-Karten
+
+
+## Dennis
+- 3x Jetway Barebone Jetway NF36-2600 (http://www.jetwaycomputer.com/NF36.html)
+- 2x RaspPi + Adapter
+- 2x Android Smartphones
+- 1x Gbit Switch 5port
