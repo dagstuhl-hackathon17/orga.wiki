@@ -96,3 +96,7 @@ translation.
  * interested in almost every topic ;-)
  * IoT-NDN, particular security and compression
  * C++ interfaces for RIOT
+
+### Dennis
+ * interested in IoT infrastructure, especially ICN for vehicular networks (Car2I, Car2Car)
+ * interested in proactive services/functions related topics for wireless ICNs (edge computing / unikernel approach)
