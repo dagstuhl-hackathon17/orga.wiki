@@ -3,7 +3,7 @@
 
 | Name|Affiliation| E-Mail| Github|
 |---|---|---|---|
-Kai Beckmann | Hochschule RheinMain | kai.beckmann(AT)hs-rm.de
+Kai Beckmann | Hochschule RheinMain | kai.beckmann(AT)hs-rm.de | kaibeckmann
 Balazs Faludi | Universität Basel | balazs.faludi(AT)unibas.ch
 Michael Frey | MSA Safety | Michael.Frey(AT)MSAsafety.com | mfrey
 Dennis Grewe | Bosch | Dennis.Grewe(AT)de.bosch.com
