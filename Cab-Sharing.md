@@ -7,18 +7,19 @@
 | Matthias Wählisch      | Sun 15:26| Türkismühle | Y |
 | Thomas Schmidt      | Sun 15:26| Türkismühle | Y |
 | Martine Lenders      | Sun 15:26| Türkismühle | Y |
-| Pekka Nikander | Sun 18:35 / 21:26 | FRA / Türkismühle | Y |
-| Michał Król | Sun 09:55  | Frankfurt Hahn  | Y |
-| Michael Frey | Sun 17:26 | Türkismühle | Y | 
-| Felix Shzu-Juraschek | Sun 17:26 | Türkismühle | Y | 
-| Stefan Mehner | Sun 17:26 | Türkismühle | Y | 
-| Hauke Petersen | Sun 20:26 | Türkismühle | Y | 
 | Oleg Hahm | Sun 15:26 | Türksmühle | Y |
 | Cenk Gündogan | Sun 15:26 | Türksmühle | Y |
 | Raphael Hiesgen | Sun 15:26 | Türksmühle | Y |
 | Michel Rottleuthner | Sun 15:26 | Türksmühle | Y |
 | Dimitri Nahm | Sun 15:26 | Türksmühle | Y |
 | Peter Kietzmann | Sun 15:26 | Türksmühle | Y |
+| Pekka Nikander | Sun 18:35 / 21:26 | FRA / Türkismühle | Y |
+| Michał Król | Sun 09:55  | Frankfurt Hahn  | Y |
+| Michael Frey | Sun 17:26 | Türkismühle | Y | 
+| Felix Shzu-Juraschek | Sun 17:26 | Türkismühle | Y | 
+| Stefan Mehner | Sun 17:26 | Türkismühle | Y | 
+| Hauke Petersen | Sun 20:26 | Türkismühle | Y | 
+
 
 
 # Departure
