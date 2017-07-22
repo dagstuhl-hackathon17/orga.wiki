@@ -16,7 +16,7 @@
 | Pekka Nikander | Sun 18:35 / 21:26 | FRA / Türkismühle | Y |
 | Michał Król | Sun 09:55  | Frankfurt Hahn  | Y |
 | Michael Frey | Sun 17:26 | Türkismühle | Y |
-| Felix Shzu-Juraschek | Sun 17:26 | Türkismühle | Y (booked taxi) | 
+| Felix Shzu-Juraschek | Sun 17:26 | Türkismühle | Y | 
 | Stefan Mehner | Sun 17:26 | Türkismühle | Y | 
 | Hauke Petersen | Sun 20:26 | Türkismühle | Y | 
 
