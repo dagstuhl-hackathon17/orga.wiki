@@ -1,7 +1,7 @@
 # Arrival
 
-| Name          | Time          | Arrival Station  | Cab sharing |
-| ------------- |-------------:|----------------:|:------------:|
+| Name          | Time          | Arrival Station  | Cab sharing | Booked
+| ------------- |-------------:|----------------:|:------------:|:------------:|
 | Robert Hartung | Sun 14:26 | Türkismühle | Y | 
 | Kai Beckmann  | Sun 14:26    | Türkismühle     | Y | 
 | Matthias Wählisch      | Sun 15:26| Türkismühle | Y |
@@ -15,7 +15,7 @@
 | Peter Kietzmann | Sun 15:26 | Türksmühle | Y |
 | Pekka Nikander | Sun 18:35 / 21:26 | FRA / Türkismühle | Y |
 | Michał Król | Sun 09:55  | Frankfurt Hahn  | Y |
-| Michael Frey | Sun 17:26 | Türkismühle | Y | 
+| Michael Frey | Sun 17:26 | Türkismühle | Y | Y|
 | Felix Shzu-Juraschek | Sun 17:26 | Türkismühle | Y | 
 | Stefan Mehner | Sun 17:26 | Türkismühle | Y | 
 | Hauke Petersen | Sun 20:26 | Türkismühle | Y | 
