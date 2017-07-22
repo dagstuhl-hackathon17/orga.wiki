@@ -3,6 +3,7 @@
 | Name          | Time          | Arrival Station  | Cab sharing |
 | ------------- |-------------:|----------------:|:------------:|
 | Robert Hartung | Sun 14:26 | Türkismühle | Y | 
+| Kai Beckmann  | Sun 14:26    | Türkismühle     | Y | 
 | Matthias Wählisch      | Sun 15:26| Türkismühle | Y |
 | Thomas Schmidt      | Sun 15:26| Türkismühle | Y |
 | Martine Lenders      | Sun 15:26| Türkismühle | Y |
