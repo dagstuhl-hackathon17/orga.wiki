@@ -100,3 +100,12 @@ translation.
 ### Dennis
  * interested in IoT infrastructure, especially ICN for vehicular networks (Car2I, Car2Car)
  * interested in proactive services/functions related topics for wireless ICNs (edge computing / unikernel approach)
+
+### Kai
+ * sDDS/DDS - data-centric, pub/sub middleware (combination with ICN?)
+ * Protocols: BLE, OpenThread, (other like ZigBee, ZigBeeIP?)
+ * Howto develop a radio driver for RIOT (Silicon Labs EFR32MG1 Mighty Gecko)
+ * Energy and RIOT
+  * Energy harvesting
+  * Sleepy devices
+  * Energy management, awareness
