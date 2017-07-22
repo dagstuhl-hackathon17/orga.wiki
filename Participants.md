@@ -15,7 +15,7 @@ Peter Kietzmann | HAW Hamburg | peter.kietzmann(AT)haw-hamburg.de
 Michal Król | University College London | m.krol(AT)ucl.ac.uk
 Martine Lenders | Freie Universität Berlin | m.lenders(AT)fu-berlin.de
 Claudio Marxer | Universität Basel | claudio.marxer(AT)unibas.ch
-Stefan Mehner | BTU Cottbus | stefan.mehner(AT)b-tu.de
+Stefan Mehner | BTU Cottbus | stefan.mehner(AT)b-tu.de | smehner1 
 Dimitri Nahm | HAW Hamburg | dimitri.nahm(AT)haw-hamburg.de
 Pekka Nikander | Aalto University | pekka.nikander(AT)aalto.fi
 Hauke Petersen | Freie Universität Berlin | hauke.petersen(AT)fu-berlin.de
