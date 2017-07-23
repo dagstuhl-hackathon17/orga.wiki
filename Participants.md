@@ -19,7 +19,7 @@ Stefan Mehner | BTU Cottbus | stefan.mehner(AT)b-tu.de | smehner1
 Dimitri Nahm | HAW Hamburg | dimitri.nahm(AT)haw-hamburg.de
 Pekka Nikander | Aalto University | pekka.nikander(AT)aalto.fi
 Hauke Petersen | Freie Universität Berlin | hauke.petersen(AT)fu-berlin.de
-Michel Rottleuthner | HAW Hamburg | michel.rottleuthner(AT)haw-hamburg.de
+Michel Rottleuthner | HAW Hamburg | michel.rottleuthner(AT)haw-hamburg.de | MichelRottleuthner
 Christopher Scherb | Universität Basel | christopher.scherb(AT)unibas.ch | blacksheeep
 Felix Shzu-Juraschek | MSA Safety| Felix.Shzu-Juraschek(AT)MSAsafety.com
 Thomas Schmidt | HAW Hamburg | t.schmidt(AT)haw-hamburg.de
