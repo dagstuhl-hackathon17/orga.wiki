@@ -12,7 +12,7 @@ Oliver Hahm | Zühlke | oleg(AT)riot-os.org
 Robert Hartung | TU Brauschweig | hartung(AT)ibr.cs.tu-bs.de | roberthartung
 Raphael Hiesgen | HAW Hamburg | Raphael.Hiesgen(AT)haw-hamburg.de
 Peter Kietzmann | HAW Hamburg | peter.kietzmann(AT)haw-hamburg.de
-Michal Król | University College London | m.krol(AT)ucl.ac.uk
+Michal Król | University College London | m.krol(AT)ucl.ac.uk | harnen
 Martine Lenders | Freie Universität Berlin | m.lenders(AT)fu-berlin.de
 Claudio Marxer | Universität Basel | claudio.marxer(AT)unibas.ch
 Stefan Mehner | BTU Cottbus | stefan.mehner(AT)b-tu.de | smehner1 
