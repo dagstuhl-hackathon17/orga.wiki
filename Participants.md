@@ -6,7 +6,7 @@
 Kai Beckmann | Hochschule RheinMain | kai.beckmann(AT)hs-rm.de | kaibeckmann
 Balazs Faludi | Universität Basel | balazs.faludi(AT)unibas.ch
 Michael Frey | MSA Safety | Michael.Frey(AT)MSAsafety.com | mfrey
-Dennis Grewe | Bosch | Dennis.Grewe(AT)de.bosch.com
+Dennis Grewe | Bosch | Dennis.Grewe(AT)de.bosch.com | anntex
 Cenk Gündogan | HAW Hamburg | cenk.guendogan(AT)haw-hamburg.de
 Oliver Hahm | Zühlke | oleg(AT)riot-os.org
 Robert Hartung | TU Brauschweig | hartung(AT)ibr.cs.tu-bs.de | roberthartung
