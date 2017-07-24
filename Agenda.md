@@ -25,8 +25,8 @@
 ## Lightning Talks
 
 - Monday: Pekka Nikander about "Towards a Federated Web of Things"
-- Tuesday: TBA
-- Wednesday: TBA
+- Tuesday: Robert Hartung about ""
+- Wednesday: Cenk Gündogan about ""
 - Thursday: TBA
 
 ## Special Social Events
