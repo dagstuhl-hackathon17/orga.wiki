@@ -24,7 +24,7 @@
 
 ## Lightning Talks
 
-- Monday: Pekka
+- Monday: Pekka Nikander about "Towards a Federated Web of Things"
 - Tuesday: TBA
 - Wednesday: TBA
 - Thursday: TBA
