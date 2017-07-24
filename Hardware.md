@@ -54,3 +54,7 @@
 - lots of jumper wires
 - tons of micro-USB wires
 - DP-HDMI-Adapter
+
+## Oleg
+- 2x SAMR21
+- 1x USB-Serial-Converter
