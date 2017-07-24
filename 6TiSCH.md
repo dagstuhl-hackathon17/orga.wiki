@@ -54,7 +54,7 @@ Please add in the "pointer" column a link to the repository/branch where the fea
 * What exactly is base mode? What's the difference to just disabling the ACK request bit?
 * How is the ACK handling in OpenWSN?
 * [AT86RF231 Datasheet](http://www.atmel.com/images/doc8111.pdf)
-* Thomas Eichinger started efforts on supporting base mode for the AT86...
+* Thomas Eichinger started efforts on supporting base mode for the AT86RF231 - [repository](https://github.com/thomaseichinger/RIOT/tree/feat/rf2xx_basic_netdev2)
 
 # Repositories
 Fork Peters fork and follow gitflow (PRs, etc.)
