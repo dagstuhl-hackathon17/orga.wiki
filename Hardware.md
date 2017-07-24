@@ -41,3 +41,16 @@
 - 2x RaspPi + Adapter
 - 2x Android Smartphones
 - 1x Gbit Switch 5port
+
+## Martine
+- RaspPi + OpenLabs (+ ICN2MQTT gateway for Felix ;-))
+- Solder
+- 2x PhyNode
+- 3x SAMR21
+- 1x Arduino Leonardo
+- 1x Econotag (sniffer)
+- 1x IO1 Xplained extension board
+- DS1307 (RTC) breakout board
+- lots of jumper wires
+- tons of micro-USB wires
+- DP-HDMI-Adapter
