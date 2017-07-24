@@ -12,5 +12,20 @@ Planning page for the OpenWSN 6TiSCH porting efforts to RIOT
 | 5 | Networking |   |   |   
 | 6 | UART (OpenVisualizer) |   |   |     
 | 7 | LEDs |   |   |     
+| 8 | Radio Base Mode
 
+## Timer
+## Radio
+## EUI64
+## Scheduler
+## Networking
+## UART (OpenVisualizer)
+## LEDs
+## Radio Base Mode
+
+# Repositories
+Fork Peters fork and follow gitflow (PRs, etc.)
+
+* [RIOT](https://github.com/PeterKietzmann/RIOT/tree/OpenWSN_port)
+* [OpenWSN Firmware](https://github.com/PeterKietzmann/openwsn-fw/tree/RIOT_port)
 
