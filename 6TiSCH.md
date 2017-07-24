@@ -2,6 +2,7 @@
 Planning page for the OpenWSN 6TiSCH porting efforts to RIOT
 
 # Work Packages
+Please add in the "pointer" column a link to the repository/branch where the feature is implemented (or an PR).
 
 |   | Description  | Pointer | Status|
 |---|---|---|---|
