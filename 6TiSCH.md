@@ -16,13 +16,44 @@ Please add in the "pointer" column a link to the repository/branch where the fea
 | 8 | Radio Base Mode
 
 ## Timer
+*
+*
+*
+
 ## Radio
+*
+*
+*
+
 ## EUI64
+*
+*
+*
+
 ## Scheduler
+*
+*
+*
+
 ## Networking
+*
+*
+*
+
 ## UART (OpenVisualizer)
+*
+*
+*
+
 ## LEDs
+*
+*
+*
+
 ## Radio Base Mode
+*
+*
+*
 
 # Repositories
 Fork Peters fork and follow gitflow (PRs, etc.)
