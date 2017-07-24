@@ -5,15 +5,15 @@ Planning page for the OpenWSN 6TiSCH porting efforts to RIOT
 Please add in the "pointer" column a link to the repository/branch where the feature is implemented (or an PR).
 
 |   | Description  | Hacker | Pointer | Status|
-|---|---|---|---|
-| 1 | Timer |   |   |   | 
-| 2 | Radio |  Oleg |   |   | 
-| 3 | EUI64 |   |   |   | 
-| 4 | Scheduler |   |   | 
-| 5 | Networking |   |   |   
-| 6 | UART (OpenVisualizer) |   |   |     
-| 7 | LEDs |   |   |     
-| 8 | Radio Base Mode | Oleg/Peter
+|---|---|---|---|---|
+| 1 | Timer | Peter  |   |   |  |
+| 2 | Radio |  Oleg |   |   | | 
+| 3 | EUI64 |  Peter |   |   |  |
+| 4 | Scheduler |   |   |  |
+| 5 | Networking |  Michael |   |  | 
+| 6 | UART (OpenVisualizer) | |   |   |     
+| 7 | LEDs | Michael |   |   |  
+| 8 | Radio Base Mode | Oleg/Peter | | |
 
 ## Timer
 * implement openwsn sctimer 
