@@ -4,54 +4,51 @@ Planning page for the OpenWSN 6TiSCH porting efforts to RIOT
 # Work Packages
 Please add in the "pointer" column a link to the repository/branch where the feature is implemented (or an PR).
 
-|   | Description  | Pointer | Status|
+|   | Description  | Hacker | Pointer | Status|
 |---|---|---|---|
 | 1 | Timer |   |   |   | 
-| 2 | Radio |   |   |   | 
+| 2 | Radio |  Oleg |   |   | 
 | 3 | EUI64 |   |   |   | 
 | 4 | Scheduler |   |   | 
 | 5 | Networking |   |   |   
 | 6 | UART (OpenVisualizer) |   |   |     
 | 7 | LEDs |   |   |     
-| 8 | Radio Base Mode
+| 8 | Radio Base Mode | Oleg/Peter
 
 ## Timer
 * implement openwsn sctimer 
 * what is the best timer for implementing sctimer?
   * xtimer
-  * rtt
+  * **perioh_rtt** might be suited as well
+      * energy optimization
+      * take over timer constants from openwsn
   * periph_timer
+      * initial work has been carried out using this timer
       * comes with restrictions for native
 
 ## Radio
-*
-*
-*
+* adapt netdev to openwsn
 
 ## EUI64
-*
-*
-*
+* port openwsn eui64 (creation) implementation to riot
+* riot luid might be a good fit
 
 ## Scheduler
-*
-*
+* replace openos mini scheduler
+* analyze if riot already supports the "task" of the openwsn mini scheduler
 *
 
-## Networking
-*
-*
-*
+## Networking API
+* adaption to the sock networking api
+* current status uses the udp openwsn api (riot main example)
 
 ## UART (OpenVisualizer)
-*
-*
-*
+* needs to be clarified (oleg?)
+
 
 ## LEDs
-*
-*
-*
+* debug pin toggle functions (hooks in mac layer) adapter to riot leds
+
 
 ## Radio Base Mode
 * What exactly is base mode? What's the difference to just disabling the ACK request bit?
