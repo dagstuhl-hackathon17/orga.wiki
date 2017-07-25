@@ -12,7 +12,7 @@ Please add in the "pointer" column a link to the repository/branch where the fea
 | 4 | Scheduler |   |   |  |
 | 5 | Networking |  Michael |   |  | 
 | 6 | UART (OpenVisualizer) | |   |   |     
-| 7 | LEDs | Michael |   |   |  
+| 7 | LEDs and Debug Pins | Michael | [repository](https://github.com/mfrey/openwsn-fw/tree/RIOT_port_LED_support) | [pr](https://github.com/PeterKietzmann/openwsn-fw/pull/1), review |  
 | 8 | Radio Base Mode | Oleg/Peter | | |
 
 ## Timer
@@ -46,7 +46,7 @@ Please add in the "pointer" column a link to the repository/branch where the fea
 * needs to be clarified (oleg?)
 
 
-## LEDs
+## LEDs and Debug PINs
 * debug pin toggle functions (hooks in mac layer) adapter to riot leds
 
 
