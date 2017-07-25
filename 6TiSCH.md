@@ -56,6 +56,13 @@ Please add in the "pointer" column a link to the repository/branch where the fea
 * [AT86RF231 Datasheet](http://www.atmel.com/images/doc8111.pdf)
 * Thomas Eichinger started efforts on supporting base mode for the AT86RF231 - [repository](https://github.com/thomaseichinger/RIOT/tree/feat/rf2xx_basic_netdev2)
 
+# Issues
+### CRLF and OpenWSN-FW
+If you fork the openwsn-fw repository from OpenWSN and add Peters fork as a remote (in order to contribute to the existing work) you run into the issue that after cloning the repository all files are marked as "modified". This is due to the fact that OpenWSN development happens on windows and the .gitattributes file in the openwsn-fw repository is set to *.text=auto if core.autocrlf is not set. 
+
+In order to be able to switch branches without commiting the modified files and generating a huge diff, just delete the gitattributes file and commit the result. This is a rather "brutal" approach (i.e. if you know a better solution, please let us know).
+
+
 # Repositories
 Fork Peters fork and follow gitflow (PRs, etc.)
 
