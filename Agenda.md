@@ -25,7 +25,7 @@
 ## Lightning Talks
 
 - Monday: Pekka Nikander about "Towards a Federated Web of Things"
-- Tuesday: Robert Hartung about ""
+- Tuesday: Robert Hartung about "Adaptive Wireless Sensor Networks"
 - Wednesday: Cenk Gündogan about ""
 - Thursday: TBA
 
