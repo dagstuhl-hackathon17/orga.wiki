@@ -1,4 +1,4 @@
-# Coding Groups
+
 
 ## CoAP Resource Discovery
 - 
