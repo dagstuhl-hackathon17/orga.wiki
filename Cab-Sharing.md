@@ -41,3 +41,4 @@
 | Michel Rottleuthner | Fr 15:32 | Türksmühle | Y |
 | Dimitri Nahm | Fr 15:32 | Türksmühle | Y |
 | Peter Kietzmann | Fr 15:32 | Türksmühle | Y |
+| Kai Beckmann | Fr 15:32 | Türksmühle | Y |
