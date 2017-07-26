@@ -25,6 +25,9 @@
 - Balazs
 - Claudio
 
+## ICN Cloud
+- Felix
+
 ## Low Power Modes/Energy Harvesting/Timer Support
 - Michel
 - Raphael
