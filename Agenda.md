@@ -26,7 +26,7 @@
 
 - Monday: Pekka Nikander about "Towards a Federated Web of Things"
 - Tuesday: Robert Hartung about "Adaptive Wireless Sensor Networks"
-- Wednesday: Cenk Gündogan about "TBA"
+- Wednesday: Cenk Gündogan about "ICN for the Constrained IoT: Nudging the Limits of Request-Response"
 - Thursday: Christopher Scherb about "TBA"
 
 ## Special Social Events
