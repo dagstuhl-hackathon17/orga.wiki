@@ -1,7 +1,7 @@
 Welcome to the Orga wiki!
 
 * [[Agenda]]
-* [[Topics]] and [[Groups]]
+* [[Topics]] and [[Coding Groups]]
 * [[Participants]]
 
 
