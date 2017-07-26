@@ -3,6 +3,7 @@ Welcome to the Orga wiki!
 * [[Agenda]]
 * [[Topics]] and [[Coding Groups]]
 * [[Participants]]
+* [[Achievements]]
 
 
 ## Logistics
