@@ -31,5 +31,6 @@
 
 ## Special Social Events
 
-- Hiking: TBA
-- Dinner @ Landgasthof Paulus: TBA
+- Hiking to Bardenbach (Wed leaving after Lightning Talk)
+- Dagstuhl Hackathon Orchester (Wed evening)
+- Dinner @ Landgasthof Paulus (Thu leaving at 6:45 pm)
