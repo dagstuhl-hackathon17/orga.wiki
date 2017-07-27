@@ -54,7 +54,7 @@
 
 | Hour | Topic |
 |---|---|
-09:00 - 10:00 | Final coding
+09:00 - 10:00 | Code sprint
 10:00 - 12:15 | Wrap-up & Farewell
 12:15 - 13:30 | Lunch
 
