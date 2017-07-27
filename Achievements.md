@@ -5,7 +5,14 @@
 - 
 
 ## TSCH
-- 
+* introduced adaption layer to OpenWSN
+  * supports led/debug pins
+  * supports EUI64 generation
+  * partial slotted UART supports
+    * requires support for OpenWSNs binary encoding
+  * ported OpenWSN sctimer (based on RIOTs periph_rtt timer)
+  * full netdev support
+  * untested and unmerged sock support
 
 ## netdev
 -
