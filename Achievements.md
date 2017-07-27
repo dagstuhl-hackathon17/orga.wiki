@@ -17,6 +17,23 @@
   * fixing bugs 
   * finish open items, clean up, testing
   * documentation
+* RIOT and OpenWSN-FW Repositories of Peter Kietzmann treated as "origin"
+  * developers branch against these repositories
+  * open pull requests against Peter Kietzmanns forks
+  * final version will be PR'ed from Peter Kietzmanns repositories
+* Developer repositories
+  * Peter Kietzmann
+    * https://github.com/PeterKietzmann/RIOT/tree/OpenWSN_port_extra_apps_uart_tmp
+    * https://github.com/PeterKietzmann/RIOT/tree/OpenWSN_port_extra_apps
+    * https://github.com/PeterKietzmann/RIOT/tree/OpenWSN_port
+    * https://github.com/PeterKietzmann/openwsn-fw/tree/RIOT_port_uart_tmp
+    * https://github.com/PeterKietzmann/openwsn-fw/tree/RIOT_port
+  * Oleg Hahm
+    * https://github.com/OlegHahm/RIOT/tree/peter_und_der_wolf
+    * https://github.com/OlegHahm/openwsn-fw/tree/deine_mutter_frisst_bugs_zum_fruehstueck
+  * Michael Frey
+    * https://github.com/mfrey/RIOT/tree/OpenWSN_port
+    * https://github.com/mfrey/openwsn-fw/tree/RIOT_port_LED_support
 
 ## netdev
 -
