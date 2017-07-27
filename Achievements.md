@@ -13,6 +13,10 @@
   * ported OpenWSN sctimer (based on RIOTs periph_rtt timer)
   * full netdev support
   * untested and unmerged sock support
+* remaining work:
+  * fixing bugs 
+  * finish open items, clean up, testing
+  * documentation
 
 ## netdev
 -
