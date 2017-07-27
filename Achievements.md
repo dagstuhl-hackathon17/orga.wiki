@@ -19,4 +19,4 @@
 - 
 
 ## Low Power Modes/Energy Harvesting/Timer Support
-- 
+- https://github.com/RIOT-OS/RIOT/pull/7420
