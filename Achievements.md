@@ -36,7 +36,9 @@
     * https://github.com/mfrey/openwsn-fw/tree/RIOT_port_LED_support
 
 ## netdev
--
+* Repositories
+  * Dimitri Nahm
+    * https://github.com/RIOT-OS/RIOT/pull/7425
 
 ## ICNLoWPAN
 - 
