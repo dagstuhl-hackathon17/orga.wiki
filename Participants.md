@@ -9,7 +9,7 @@ Michael Frey | MSA Safety | Michael.Frey(AT)MSAsafety.com | mfrey
 Dennis Grewe | Bosch | Dennis.Grewe(AT)de.bosch.com | anntex
 Cenk Gündogan | HAW Hamburg | cenk.guendogan(AT)haw-hamburg.de
 Oliver Hahm | Zühlke | oleg(AT)riot-os.org
-Robert Hartung | TU Brauschweig | hartung(AT)ibr.cs.tu-bs.de | roberthartung
+Robert Hartung | TU Braunschweig | hartung(AT)ibr.cs.tu-bs.de | roberthartung
 Raphael Hiesgen | HAW Hamburg | Raphael.Hiesgen(AT)haw-hamburg.de
 Peter Kietzmann | HAW Hamburg | peter.kietzmann(AT)haw-hamburg.de | peterkietzmann
 Michal Król | University College London | m.krol(AT)ucl.ac.uk | harnen
