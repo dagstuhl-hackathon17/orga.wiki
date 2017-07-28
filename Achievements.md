@@ -36,9 +36,21 @@
     * https://github.com/mfrey/openwsn-fw/tree/RIOT_port_LED_support
 
 ## netdev
+* SiliconLabs lib ported to RIOT as a package
+* TX and RX for nrf52 in IEEE 802.15.4 mode
+* Port of `gnrc_netif2` to GNRC
 * Repositories
   * Dimitri Nahm
     * https://github.com/RIOT-OS/RIOT/pull/7425
+  * Martine Lenders
+    * https://github.com/RIOT-OS/RIOT/pull/7370
+    * https://github.com/RIOT-OS/RIOT/pull/7404
+    * https://github.com/RIOT-OS/RIOT/pull/7409
+    * https://github.com/RIOT-OS/RIOT/pull/7410
+    * https://github.com/RIOT-OS/RIOT/pull/7414
+    * https://github.com/RIOT-OS/RIOT/pull/7417
+    * https://github.com/RIOT-OS/RIOT/pull/7419
+    * https://github.com/RIOT-OS/RIOT/pull/7424
 
 ## ICNLoWPAN
 - 
