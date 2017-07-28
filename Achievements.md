@@ -43,6 +43,7 @@
 ## ICNLoWPAN
 * CCN-lite V2
   * finished port to RIOT
+  * Doxygen
 * NDN Packet Format Compression
   * discussed and drafted an initial compression scheme
     * name compression
