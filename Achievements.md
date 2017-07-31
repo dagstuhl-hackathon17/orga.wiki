@@ -1,7 +1,7 @@
 
 
 ## CoRE Resource Discovery
-* implementation of CoRE Resource Directory (RD) in Javascript for node.js and Node-RED:
+* Implementation of CoRE Resource Directory (RD) in Javascript for node.js and Node-RED:
   * RD: https://github.com/Ell-i/coap-rd
   * Node-RED node: https://github.com/Ell-i/node-red-contrib-coap-rd
 * Upstream fixes to `node.js` and `libuv`:
