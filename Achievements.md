@@ -1,8 +1,23 @@
 
 
-## CoAP Resource Discovery
-- https://github.com/Ell-i/coap-rd
-- 
+## CoRE Resource Discovery
+* implementation of CoRE Resource Directory (RD) in Javascript for node.js and Node-RED:
+  * RD: https://github.com/Ell-i/coap-rd
+  * Node-RED node: https://github.com/Ell-i/node-red-contrib-coap-rd
+* Upstream fixes to `node.js` and `libuv`:
+  * https://github.com/nodejs/node/pull/14500
+  * https://github.com/libuv/libuv/pull/1445
+* CoRE RD client in RIOT:
+  * simple registration: https://github.com/RIOT-OS/RIOT/pull/7406
+  * full client: https://github.com/RIOT-OS/RIOT/pull/7428
+* Fixes and enhancements to `gcoap` and `nanocoap`:
+  * https://github.com/RIOT-OS/RIOT/pull/7408
+  * https://github.com/RIOT-OS/RIOT/pull/7407
+  * https://github.com/RIOT-OS/RIOT/pull/7402
+  * https://github.com/RIOT-OS/RIOT/pull/7413
+  * https://github.com/kaspar030/sock/pull/16
+  * https://github.com/kaspar030/sock/pull/17
+  * https://github.com/kaspar030/sock/pull/18
 
 ## TSCH
 * introduced adaption layer to OpenWSN
